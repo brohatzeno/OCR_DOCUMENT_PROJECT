@@ -1,0 +1,36 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+ocr-env/
+
+# Ignore Python cache files
+
+*.pyc
+
+# Ignore processed images, but not raw data
+data/processed/
+data/temp/
+src/__pycache__/
+
+# Large file types globally (optional, except in data/raw)
+*.pkl
+*.joblib
+*.h5
+
+# OS files
+.DS_Store
+data/processed/
+data/temp/
+*.jpg
+*.png
+*.tiff
+*.pkl
+*.joblib
+data/processed/
+data/temp/
+*.jpg
+*.png
+*.tiff
+*.pkl
+*.joblib
